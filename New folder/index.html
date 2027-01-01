@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sutharsan Designer — Interior Designer &amp; Spatial Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page-shell">
+    <!-- Top Header Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <span class="role-primary">INTERIOR DESIGNER</span>
+        <span class="role-secondary">EXTERIOR &amp; SPATIAL CREATOR</span>
+      </div>
+
+      <nav class="topbar-tabs" aria-label="View mode">
+        <button type="button" class="tab-btn active" data-view="portfolio">PORTFOLIO</button>
+        <button type="button" class="tab-btn" data-view="projects">PROJECTS</button>
+      </nav>
+
+      <a href="#contact" class="topbar-right">
+        <span>AVAILABLE FOR FREELANCE</span>
+        <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 1L14.4 9.6L23 12L14.4 14.4L12 23L9.6 14.4L1 12L9.6 9.6L12 1Z" />
+        </svg>
+      </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="liquid-blob liquid-blob-1" aria-hidden="true"></div>
+      <div class="liquid-blob liquid-blob-2" aria-hidden="true"></div>
+      <div class="hero-bg-word" aria-hidden="true">PORTFOLIO</div>
+
+      <div class="hero-portrait-wrap">
+        <img src="assets/designer-portrait.png" alt="Sutharsan — Interior Designer" class="hero-portrait" />
+        <div class="hero-portrait-fade"></div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="hero-hello">Hello, I'm</p>
+          <h1 class="hero-name">
+            <span>SUTHARSAN</span>
+            <span>DESIGNER</span>
+          </h1>
+          <h2 class="hero-title">
+            INTERIOR &amp; ARCHITECTURAL<br />
+            DESIGNER
+          </h2>
+          <p class="hero-bio">
+            Creative and detail-oriented Interior and Architectural Designer
+            with expertise in residential, commercial, and hospitality projects.
+            Skilled in space planning, concept development, material selection,
+            lighting design, and photorealistic 3D visualization.
+          </p>
+          <div class="hero-location-tag">
+            <span class="globe-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="9" />
+                <ellipse cx="12" cy="12" rx="4" ry="9" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+              </svg>
+            </span>
+            <span>AVAILABLE WORLDWIDE</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-tagline-card">
+            <span class="sparkle-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2L14 10L22 12L14 14L12 22L10 14L2 12L10 10L12 2Z" />
+              </svg>
+            </span>
+            <p>
+              Turning spaces into<br />
+              living architectural<br />
+              experiences.
+            </p>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">44+</span>
+              <span class="stat-label">DESIGN<br />PROJECTS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">15%</span>
+              <span class="stat-label">MATERIAL<br />COST SAVED</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section class="projects-section" id="projects">
+      <div class="section-header-bar">
+        <h2 class="section-heading">SELECTED PROJECTS</h2>
+        <button type="button" class="view-all-btn" id="viewAllBtn">
+          <span>VIEW ALL PROJECTS</span>
+          <span class="arrow-long" aria-hidden="true">&#8594;</span>
+        </button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-project="0" tabindex="0" role="button" aria-label="Open Shyon Suite project">
+          <div class="project-thumb">
+            <img src="assets/projects/shyon-bedroom-3.jpg"
+              alt="Shyon Creation contemporary walnut and linen bedroom suite" />
+            <div class="project-thumb-overlay">
+              <span class="thumb-kicker">RESIDENTIAL</span>
+              <span class="thumb-headline">SHYON<br />SUITE</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-index">01</span>
+            <div class="project-info">
+              <h3>SHYON CREATION</h3>
+              <p>CONTEMPORARY BEDROOM SUITE</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">&#8594;</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="1" tabindex="0" role="button"
+          aria-label="Open Iyappen Residence project">
+          <div class="project-thumb">
+            <img src="assets/projects/iyappen-bedroom.jpg" alt="Iyappen Residence luxury minimalist master bedroom" />
+            <div class="project-thumb-overlay light-overlay">
+              <span class="thumb-kicker">MASTER SUITE</span>
+              <span class="thumb-headline">Timeless<br />Crafted<br />Sanctuary</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-index">02</span>
+            <div class="project-info">
+              <h3>IYAPPEN RESIDENCE</h3>
+              <p>FIRST FLOOR BEDROOM 02</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">&#8594;</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="2" tabindex="0" role="button"
+          aria-label="Open Serene Suite project">
+          <div class="project-thumb">
+            <img src="assets/projects/bedroom-2.jpg" alt="Warm timber wardrobe and arched window nook bedroom" />
+            <div class="project-thumb-overlay">
+              <span class="thumb-kicker">INTERIOR</span>
+              <span class="thumb-headline">WARM<br />TIMBER<br />RETREAT</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-index">03</span>
+            <div class="project-info">
+              <h3>SERENE RESIDENCE</h3>
+              <p>BEDROOM &amp; WINDOW NOOK</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">&#8594;</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dedicated Project Showcase Section -->
+    <section class="project-showcase-section" id="project-showcase">
+      <div class="section-header-bar showcase-header">
+        <div>
+          <span class="showcase-kicker">CURATED ARCHIVE</span>
+          <h2 class="section-heading">PROJECT SHOWCASE</h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">ALL
+            (44)</button>
+          <button type="button" class="filter-tab" data-filter="meru" role="tab" aria-selected="false">MERU
+            RESIDENCE</button>
+          <button type="button" class="filter-tab" data-filter="living" role="tab"
+            aria-selected="false">LIVING &amp; DINING</button>
+          <button type="button" class="filter-tab" data-filter="bedroom" role="tab"
+            aria-selected="false">BEDROOMS</button>
+          <button type="button" class="filter-tab" data-filter="bathroom" role="tab"
+            aria-selected="false">BATHROOMS</button>
+          <button type="button" class="filter-tab" data-filter="pooja" role="tab"
+            aria-selected="false">POOJA ROOM</button>
+          <button type="button" class="filter-tab" data-filter="exterior" role="tab"
+            aria-selected="false">EXTERIOR</button>
+        </div>
+      </div>
+
+      <div class="showcase-grid" id="showcaseGrid"></div>
+      <div class="showcase-more-wrap" id="showcaseMoreWrap">
+        <button type="button" class="showcase-more-btn" id="showcaseMoreBtn">SHOW MORE PROJECTS</button>
+      </div>
+    </section>
+
+    <!-- Middle 3-Column Section -->
+    <section class="details-grid">
+      <!-- Column 1: Skills & Languages -->
+      <div class="details-col edu-skills-col">
+        <h2 class="section-heading">SKILLS &amp; LANGUAGES</h2>
+
+        <div class="sub-block">
+          <h3 class="sub-label">SKILLS &amp; SOFTWARE</h3>
+          <div class="skills-wrap">
+            <span class="skill-pill">AUTOCAD</span>
+            <span class="skill-pill">SKETCHUP</span>
+            <span class="skill-pill">REVIT</span>
+            <span class="skill-pill">LUMION</span>
+            <span class="skill-pill">ENSCAPE</span>
+            <span class="skill-pill">D5 RENDER</span>
+            <span class="skill-pill">BLENDER</span>
+            <span class="skill-pill">PHOTOSHOP</span>
+            <span class="skill-pill">INDESIGN</span>
+            <span class="skill-pill">STAAD PRO</span>
+            <span class="skill-pill">SKETCHING</span>
+            <span class="skill-pill">AI TOOLS</span>
+            <span class="skill-pill">ENGLISH (ADV)</span>
+            <span class="skill-pill">TAMIL (ADV)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: Work Process -->
+      <div class="details-col process-col">
+        <h2 class="section-heading">WORK PROCESS</h2>
+
+        <ol class="process-list">
+          <li class="process-step">
+            <span class="step-num">01</span>
+            <div class="step-icon-wrap">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="11" cy="11" r="6" />
+                  <line x1="16" y1="16" x2="20" y2="20" />
+                </svg>
+              </span>
+            </div>
+            <div class="step-content">
+              <h3>DISCOVER</h3>
+              <p>Understanding spatial goals, site architecture, and client lifestyle.</p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="step-num">02</span>
+            <div class="step-icon-wrap">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path
+                    d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.8c.7.6 1.2 1.4 1.4 2.2h4.2c.2-.8.7-1.6 1.4-2.2A6 6 0 0 0 12 3z" />
+                </svg>
+              </span>
+            </div>
+            <div class="step-content">
+              <h3>CONCEPT</h3>
+              <p>Moodboarding, spatial zoning, and tactile material curation.</p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="step-num">03</span>
+            <div class="step-icon-wrap">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                </svg>
+              </span>
+            </div>
+            <div class="step-content">
+              <h3>DESIGN</h3>
+              <p>Photorealistic 3D visuals, lighting studies, and bespoke millwork.</p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="step-num">04</span>
+            <div class="step-icon-wrap">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="4" y="4" width="16" height="16" rx="1" />
+                  <path d="M4 10h16M10 4v16" />
+                </svg>
+              </span>
+            </div>
+            <div class="step-content">
+              <h3>BUILD</h3>
+              <p>Technical CAD drawings, vendor coordination, and site supervision.</p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="step-num">05</span>
+            <div class="step-icon-wrap">
+              <span class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M22 2L11 13" />
+                  <path d="M22 2L15 22l-4-9-9-4 20-7z" />
+                </svg>
+              </span>
+            </div>
+            <div class="step-content">
+              <h3>DELIVER</h3>
+              <p>FF&amp;E installation, art styling, and final spatial handover.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Column 3: Quote Card -->
+      <aside class="details-col quote-col">
+        <div class="quote-mark" aria-hidden="true">&#8220;</div>
+        <blockquote class="quote-text">
+          Good interior design is not just how a room looks, but how it makes you feel.
+        </blockquote>
+        <div class="quote-signature">Sutharsan</div>
+        <div class="quote-footer">
+          <p>LET'S CREATE<br />SOMETHING GREAT<br />TOGETHER.</p>
+          <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 1L14.4 9.6L23 12L14.4 14.4L12 23L9.6 14.4L1 12L9.6 9.6L12 1Z" />
+          </svg>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Contact / Footer Section -->
+    <footer class="contact-section" id="contact">
+      <div class="contact-left">
+        <h2 class="contact-heading">
+          LET'S WORK<br />
+          TOGETHER
+          <svg class="star-icon inline-star" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 1L14.4 9.6L23 12L14.4 14.4L12 23L9.6 14.4L1 12L9.6 9.6L12 1Z" />
+          </svg>
+        </h2>
+        <p class="contact-copy">
+          I'm currently open for residential, hospitality, and bespoke
+          commercial commissions. Let's craft an unforgettable space.
+        </p>
+        <a href="mailto:sutharsanm955@gmail.com" class="cta-row">
+          <span class="cta-circle" aria-hidden="true">&#8594;</span>
+          <span class="cta-text">AVAILABLE FOR FREELANCE</span>
+        </a>
+      </div>
+
+      <div class="contact-info-list">
+        <a href="mailto:sutharsanm955@gmail.com" class="contact-item">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <polyline points="3,7 12,13 21,7" />
+            </svg>
+          </span>
+          <span>sutharsanm955@gmail.com</span>
+        </a>
+
+        <a href="https://sutharsanm955.wixsite.com/mysite" target="_blank" rel="noreferrer" class="contact-item">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="12" r="9" />
+              <ellipse cx="12" cy="12" rx="4" ry="9" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+            </svg>
+          </span>
+          <span>sutharsanm955.wixsite.com/mysite</span>
+        </a>
+
+        <a href="tel:+919360461283" class="contact-item">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </span>
+          <span>+91 93604 61283</span>
+        </a>
+
+        <div class="contact-item">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+              <circle cx="12" cy="11" r="2" />
+            </svg>
+          </span>
+          <span>Karaikkudi, Tamilnadu, India</span>
+        </div>
+      </div>
+
+      <div class="contact-visual">
+        <img src="assets/studio-desk.jpg" alt="Interior design studio material board and workspace" />
+      </div>
+    </footer>
+  </div>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta-top">
+          <span id="modalIndex" class="modal-index">01</span>
+          <span id="modalCategory" class="modal-category">RESIDENTIAL INTERIOR</span>
+        </div>
+        <h3 id="modalTitle" class="modal-title">OBSIDIAN RESIDENCE</h3>
+        <p id="modalDesc" class="modal-desc"></p>
+        <div class="modal-specs" id="modalSpecs"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
